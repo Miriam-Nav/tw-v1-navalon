@@ -25,7 +25,7 @@ defineProps({
       <article
         v-for="artista in artistas"
         :key="artista.id"
-        class="bg-gray-900 text-white rounded overflow-hidden border border-gray-800 transition duration-300 hover:-translate-y-1"
+        class="bg-gradient-to-b from-purple-950 to-rose-950 text-white rounded overflow-hidden border border-rose-900/50 transition duration-300 hover:-translate-y-1"
       >
         <img
           :src="artista.imagen"

@@ -15,7 +15,7 @@ const diaSeleccionado = ref(0)
 
 <template>
   <!-- Programación por días -->
-  <section id="programacion" class="py-16 px-4 bg-gray-950 text-white">
+  <section id="programacion" class="py-16 px-4 bg-gradient-to-b from-purple-950 to-rose-950 text-white">
     <div class="max-w-4xl mx-auto">
       <div class="mb-8">
         <p class="text-xs font-bold uppercase tracking-widest text-amber-400 mb-2">
@@ -39,7 +39,7 @@ const diaSeleccionado = ref(0)
           :class="
             diaSeleccionado === index
               ? 'bg-amber-400 text-gray-950'
-              : 'bg-gray-900 text-gray-300 border border-gray-800 hover:bg-gray-800 hover:text-white'
+              : 'bg-black/30 text-white border border-white/20 hover:bg-black/50'
           "
         >
           {{ dia.dia }}
@@ -51,10 +51,10 @@ const diaSeleccionado = ref(0)
         <div
           v-for="evento in programacion[diaSeleccionado].eventos"
           :key="evento.hora + evento.actividad"
-          class="bg-gray-900 border border-gray-800 rounded p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3"
+          class="bg-black/35 border border-white/15 rounded p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3"
         >
           <div class="flex items-center gap-4">
-            <span class="font-mono text-lg font-bold text-amber-400">
+            <span class="font-mono text-lg font-bold text-amber-300">
               {{ evento.hora }}
             </span>
             <h3 class="text-base sm:text-lg font-semibold text-white">
@@ -62,7 +62,7 @@ const diaSeleccionado = ref(0)
             </h3>
           </div>
 
-          <span class="text-xs font-semibold uppercase tracking-wider text-rose-300 bg-rose-950/60 border border-rose-800/60 px-3 py-1 rounded self-start sm:self-auto">
+          <span class="text-xs font-semibold uppercase tracking-wider text-white bg-white/10 border border-white/20 px-3 py-1 rounded self-start sm:self-auto">
             {{ evento.escenario }}
           </span>
         </div>
