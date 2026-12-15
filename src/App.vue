@@ -1,7 +1,10 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import { festival } from './data/festival'
+import HeroFestival from './components/HeroFestival.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <div class="min-h-screen bg-white text-gray-900">
+    <HeroFestival :info="festival.info" />
+  </div>
 </template>
