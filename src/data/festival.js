@@ -1,4 +1,4 @@
-// Datos generales, cartel, programación y entradas del festival
+// Datos del festival
 export const festival = {
   info: {
     nombre: 'SOLARIS FEST',

@@ -9,11 +9,11 @@ const props = defineProps({
   },
 })
 
-// Imagen de concierto de fondo para combinar con el degradado
+// Imagen de fondo del festival
 const imagenFondo =
   'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=1600&q=80'
 
-// Guarda los valores de la cuenta atrás en tiempo real
+// Guarda los valores de la cuenta atrás
 const cuentaAtras = ref({
   dias: 0,
   horas: 0,
@@ -51,13 +51,13 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <!-- Cabecera a pantalla completa con foto de concierto y degradado encima -->
+  <!-- Cabecera con foto y degradado -->
   <header
     id="inicio"
     class="relative min-h-screen flex flex-col justify-between text-white bg-cover bg-center"
     :style="{ backgroundImage: `url(${imagenFondo})` }"
   >
-    <!-- Capa de degradado festivo sobre la fotografía -->
+    <!-- Capa de degradado -->
     <div
       class="absolute inset-0 bg-gradient-to-tr from-rose-700/85 via-purple-900/75 to-amber-500/70"
       aria-hidden="true"
@@ -117,7 +117,7 @@ onUnmounted(() => {
       </div>
     </div>
 
-    <!-- Franja inferior de cuenta atrás de extremo a extremo -->
+    <!-- Franja de cuenta atrás -->
     <div class="relative z-10 bg-black/50 backdrop-blur-sm border-t border-white/15">
       <div class="max-w-4xl mx-auto grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/15 text-center">
         <div class="py-5 px-4">
